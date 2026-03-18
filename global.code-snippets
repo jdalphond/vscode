@@ -1,0 +1,63 @@
+{
+	"Preferred Vue3": {
+		"prefix": "vue - preferred",
+		"scope": "vue,html",
+		"body": [
+			"<template>",
+			"  <div>",
+			"    $1",
+			"  </div>",
+			"</template>",
+			"",
+			"<script setup>",
+			"$2",
+			"</script>",
+			"",
+			"<style scoped>",
+			"$3",
+			"</style>"
+		],
+		"description": "Vue 3 component — template, script setup, scoped style"
+	},
+	"Pinia Composition Store": {
+		"prefix": "pinia -composition",
+		"scope": "javascript,typescript,vue",
+		"description": "Pinia store — composition API style",
+		"body": [
+			"import { defineStore } from 'pinia'",
+			"import { ref, computed } from 'vue'",
+			"",
+			"export const use${1:My}Store = defineStore('$2', () => {",
+			"  const $3 = ref($4)",
+			"",
+			"  const $5 = computed(() => $6)",
+			"",
+			"  function $7() {",
+			"    $8",
+			"  }",
+			"",
+			"  return { $3, $5, $7 }",
+			"})"
+		]
+	},
+	"Pinia Options Store": {
+		"prefix": "pinia -options",
+		"scope": "javascript,typescript,vue",
+		"description": "Pinia store — options API style",
+		"body": [
+			"import { defineStore } from 'pinia'",
+			"",
+			"export const use${1:My}Store = defineStore('$2', {",
+			"  state: () => ({",
+			"    $3",
+			"  }),",
+			"  getters: {",
+			"    $4",
+			"  },",
+			"  actions: {",
+			"    $5",
+			"  },",
+			"})"
+		]
+	}
+}

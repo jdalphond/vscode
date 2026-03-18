@@ -1,0 +1,71 @@
+{
+	"Vuetify Datatable -preferred": {
+		"prefix": "v-datatable - preferred",
+		"scope": "vue,html",
+		"description": "Vuetify v-data-table with headers and items stubbed",
+		"body": [
+			"<v-data-table",
+			"  :headers=\"headers\"",
+			"  :items=\"items\"",
+			"  :loading=\"loading\"",
+			"  item-value=\"id\"",
+			">",
+			"  <template #item.actions=\"{ item }\">",
+			"    $1",
+			"  </template>",
+			"</v-data-table>"
+		]
+	},
+	"Vuetify Dialog -preferred": {
+		"prefix": "v-dialog -preferred",
+		"scope": "vue,html",
+		"description": "Vuetify v-dialog with activator and card inside",
+		"body": [
+			"<v-dialog v-model=\"dialog\" max-width=\"500\">",
+			"  <template #activator=\"{ props }\">",
+			"    <v-btn v-bind=\"props\">$1</v-btn>",
+			"  </template>",
+			"  <v-card>",
+			"    <v-card-title>$2</v-card-title>",
+			"    <v-card-text>$3</v-card-text>",
+			"    <v-card-actions>",
+			"      <v-spacer />",
+			"      <v-btn variant=\"text\" @click=\"dialog = false\">Cancel</v-btn>",
+			"      <v-btn color=\"primary\" @click=\"$4\">$5</v-btn>",
+			"    </v-card-actions>",
+			"  </v-card>",
+			"</v-dialog>"
+		]
+	},
+	"Vuetify Card - preferred": {
+		"prefix": "v-card -preferred",
+		"scope": "vue,html",
+		"description": "Vuetify v-card with title, subtitle, text, actions",
+		"body": [
+			"<v-card>",
+			"  <v-card-title>$1</v-card-title>",
+			"  <v-card-subtitle>$2</v-card-subtitle>",
+			"  <v-card-text>$3</v-card-text>",
+			"  <v-card-actions>",
+			"    <v-spacer />",
+			"    <v-btn variant=\"text\" @click=\"$4\">$5</v-btn>",
+			"  </v-card-actions>",
+			"</v-card>"
+		]
+	},
+	"Vuetify Form -preferred": {
+		"prefix": "v-form -preferred",
+		"scope": "vue,html",
+		"description": "Vuetify v-form with ref, fields, and submit handler",
+		"body": [
+			"<v-form ref=\"form\" @submit.prevent=\"onSubmit\">",
+			"  <v-text-field",
+			"    v-model=\"$1\"",
+			"    label=\"$2\"",
+			"    :rules=\"[$3]\"",
+			"  />",
+			"  <v-btn type=\"submit\" color=\"primary\">$4</v-btn>",
+			"</v-form>"
+		]
+	}
+}
